@@ -12,6 +12,8 @@
 
     <!-- QR Code generator -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+        <!-- jsPDF for direct client-side PDF card generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 
 <body>
@@ -154,6 +156,24 @@
 
                         <span class="menu-card-arrow">→</span>
                     </button>
+                    
+                                        <!-- PRINT CARDS (PDF) -->
+                    <button class="menu-card menu-print-cards"
+                            id="downloadCardsPdfButton" type="button">
+
+                        <span class="menu-card-icon">🖨️</span>
+
+                        <span class="menu-card-title">PRINT CARDS</span>
+
+                        <span class="menu-card-description">
+                            Download all 100 cards as an A4 landscape PDF (6 per page).
+                        </span>
+
+                        <span class="menu-card-tag">PDF DOWNLOAD</span>
+
+                        <span class="menu-card-arrow">↓</span>
+                    </button>
+
 
                 </div>
 
@@ -1030,6 +1050,8 @@
 <script src="js/offline/number-table.js"></script>
 
 <!-- Application events and startup (must load last) -->
+<!-- Printable PDF deck exporter -->
+<script src="js/print-cards.js"></script>
 <script src="js/app.js"></script>
 
 </body>
